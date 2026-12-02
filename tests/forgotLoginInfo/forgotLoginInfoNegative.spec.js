@@ -49,7 +49,7 @@ const parameters = [
     { 
         ...user, 
         zipCode: '', 
-        estName: 'empty zip code', 
+        testName: 'empty zip code', 
         message: EMPTY_ZIPCODE_MESSAGE },
     { 
         ...user, 

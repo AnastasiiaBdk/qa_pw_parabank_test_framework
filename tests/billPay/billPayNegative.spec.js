@@ -5,7 +5,7 @@ import * as allure from 'allure-js-commons';
 
 const parameters = [
     {
-        testname : 'empty amount',
+        testName : 'empty amount',
         amount : '',
         message : EMPTY_AMOUNT,
     },

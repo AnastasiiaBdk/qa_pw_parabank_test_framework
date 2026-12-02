@@ -6,7 +6,7 @@ import * as allure from 'allure-js-commons';
 
 const parameters = [
     {
-        testname : 'valid amount',
+        testName : 'valid amount',
         amount : generateValidAmount(),
     },
     {
